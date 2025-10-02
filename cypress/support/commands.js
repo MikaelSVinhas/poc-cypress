@@ -4,7 +4,7 @@ Cypress.Commands.add("cartMenu", () => {
 });
 
 Cypress.Commands.add("login", (email, password) => {
-  cy.get('[data-testid="txtEmail"]').clear().type(email);
+  cy.get('[data-testid="txtEmail"], #email').clear().type(email);
   cy.get('[data-testid="txtPassword"]').clear().type(password);
   cy.get('[data-testid="btnEntrar"]').click();
 });

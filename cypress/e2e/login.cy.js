@@ -28,10 +28,8 @@ describe("Login", () => {
 
   it("Deve validar campo obrigatório de senha", () => {
     cy.cartMenu()
-    cy.get('[data-testid="txtEmail"]').type("teste@qa.com")
+    cy.get('[data-testid="txtEmail"], #email').type("teste@qa.com")
     cy.get('[data-testid="btnEntrar"]').click()
     cy.get('[data-testid="lblRequiredSenha"]') .should("be.visible").and("have.text", "Por favor, insira a senha.")
   })
 })
-
-//npx cypress run --record --key 924e3bd4-d298-4a8e-90d6-cf04967f79ce
