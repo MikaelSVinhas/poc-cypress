@@ -1,0 +1,11 @@
+{
+  "validUser": {
+    "userName": "Mikael Vinhas",
+    "email": "mikael_vinhas@hotmail.com",
+    "password": "Teste@123"
+  },
+  "invalidUser": {
+    "email": "invalido@qa.com",
+    "password": "errada"
+  }
+}
